@@ -1,6 +1,6 @@
 # Welcome to the VoxSkinsWiki!
 
-_On here you will find Tutorials about League of Legends modding and also get the latest informations and workflows on how to create and install your Custom Skins. The Wiki will be updated every day. If you have any wish for a tutorial you can ask me TheKillerey on Discord._
+_On here you will find Tutorials about League of Legends modding and also get the latest informations and workflows on how to create and install your Custom Skins. The Wiki will be updated every day. If you have any wish for a tutorial you can ask me TheKillerey#8127 on Discord._
 
 # Index
 * How to install custom skins with Fantome
