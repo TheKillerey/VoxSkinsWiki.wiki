@@ -3,7 +3,7 @@
 _On here you will find Tutorials about League of Legends modding and also get the latest informations and workflows on how to create and install your Custom Skins. The Wiki will be updated every day. If you have any wish for a tutorial you can ask me TheKillerey#8127 on Discord._
 
 # Index
-* How to install custom skins with Fantome
+* [How to install custom skins with Fantome](https://github.com/TheKillerey/VoxSkinsWiki/wiki/How-to-install-Custom-Skins-with-Fantome)
 * How to install custom skins with LCS
 * How to extract and find your League Files
 * How to create your first custom skin
