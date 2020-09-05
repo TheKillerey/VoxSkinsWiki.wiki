@@ -36,7 +36,7 @@ Download Skins from [https://voxskins.com](VoxSkins) or my [https://www.dropbox.
 ![](https://media.discordapp.net/attachments/703516038263865358/751874025055191060/Tutorial10.PNG)
 ![](https://media.discordapp.net/attachments/703516038263865358/751874081267122306/Desktop_Screenshot_2020.09.05_-_20.36.23.70.png)
 
-
+![](https://github.com/LoL-Fantome/Fantome/raw/master/Images/fantomebanner.png)
 
 # Requirements
 * Windows 10, 8.1 or 7
