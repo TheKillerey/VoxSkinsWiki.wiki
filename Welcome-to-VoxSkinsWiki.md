@@ -1,6 +1,22 @@
-# Welcome to the VoxSkins Wiki!
+# Welcome to the VoxSkinsWiki!
 
-_On here you will find Tutorials about League of Legends modding and also get the latest informations and workflows on how to create and install your Custom Skins._
+_On here you will find Tutorials about League of Legends modding and also get the latest informations and workflows on how to create and install your Custom Skins. The Wiki will be updated every day. If you have any wish for a tutorial you can ask me TheKillerey on Discord._
+
+# Index
+* How to install custom skins with Fantome
+* How to install custom skins with LCS
+* How to extract and find your League Files
+* How to create your first custom skin
+* How to create a map skin [Easy]
+* How to create a map skin [Advanced]
+* How to create sound mods
+* How to extract .skn (SimpleSkinFiles)
+* How to extract .mapgeo (Mapgeometry)
+* How to modify .bin (League Binary)
+* How to extract .bnk (Sound Bank)
+* How to create your custom champion skin
+
+# Social
 
 **Discord Channels**:
 * [VoxSkins](https://discord.gg/GXR9G8H)
