@@ -18,3 +18,5 @@ This format works good with 3D-Viewer (from Windows 10) and Blender
 ![](https://media.discordapp.net/attachments/703516038263865358/752146118694928424/unknown.png)
 10. Done! Check your folder were you extracted all the files.
 ![](https://media.discordapp.net/attachments/703516038263865358/752146436984012840/unknown.png)
+
+![](https://github.com/Crauzer/Obsidian/raw/master/Images/obsidian-banner.png)
