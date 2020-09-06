@@ -9,7 +9,7 @@
 5. Locate the League of Legends Wad's Folder: "Your Driver"\Riot Games\League of Legends\Game\DATA\FINAL
 ![](https://media.discordapp.net/attachments/703516038263865358/752145303460904990/unknown.png)
 6. Choose a wad.client file you want to open
-7. You can view .dds, .skn, .mapgeo, .sco, scb files (All file type informations)
+7. You can view .dds, .skn, .mapgeo, .sco, scb files ([Infos](https://github.com/TheKillerey/VoxSkinsWiki/wiki/Informations-about-all-League-file-types))
 ![](https://media.discordapp.net/attachments/703516038263865358/752145602938273853/unknown.png)
 8. Right click the file and you can extract champion files ".skn" to ".gltf" format. 
 This format works good with 3D-Viewer (from Windows 10) and Blender
