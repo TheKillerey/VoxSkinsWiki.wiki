@@ -11,7 +11,8 @@
 6. Choose a wad.client file you want to open
 7. You can view .dds, .skn, .mapgeo, .sco, scb files (All file type informations)
 ![](https://media.discordapp.net/attachments/703516038263865358/752145602938273853/unknown.png)
-8. Right click the file and you can extract champion files ".skn" to ".gltf" format. This format works good with 3D-Viewer (from Windows 10) and Blender
+8. Right click the file and you can extract champion files ".skn" to ".gltf" format. 
+This format works good with 3D-Viewer (from Windows 10) and Blender
 ![](https://media.discordapp.net/attachments/703516038263865358/752145761646674021/unknown.png)
 9. Now you can "extract" all or "extract selected" files
 ![](https://media.discordapp.net/attachments/703516038263865358/752146118694928424/unknown.png)
