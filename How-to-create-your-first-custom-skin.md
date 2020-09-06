@@ -2,7 +2,7 @@ Tools used in this Tutorial:
 * Photoshop (Gimp and Paint works too)
 * Obsidian
 * LCSManager
-* XnConvert (Best free image convertion tool)
+* [XnConvert](https://www.xnview.com/de/xnconvert/#downloads) (Best free image convertion tool)
 
 I personally use the LCSManager by moonshadow565 to create my mods because we can edit the mods. So let's simply create a recolored custom skin.
 
