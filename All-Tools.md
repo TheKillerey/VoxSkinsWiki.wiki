@@ -38,6 +38,6 @@
 
 * [Source Code](https://cdn.discordapp.com/attachments/527888630287564824/705111192959451166/sourcecode_oldrift.txt) to create correctly mapgeo files (Requires [Fantome.Library](https://github.com/LoL-Fantome/Fantome.Libraries.League) and [Visual Studio](https://visualstudio.microsoft.com/de/downloads/) 2017 -> Above) Code is used in **program.cs**
 
-* All League Champs in GLTF format (Soon)
+* [All League Champs in GLTF format + Raw Files](https://www.dropbox.com/s/nprwq45k4qt9s3m/LeagueChampsGLTF%2BRAW.zip?dl=0)
 
 * [Resources by VoXSkins](https://voxskins.com/resources/)
